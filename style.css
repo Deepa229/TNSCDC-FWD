@@ -1,0 +1,95 @@
+To provide CSS code for styling a page like the one in the image, I'll give you a basic example. This CSS will style the "About Me" section with a profile picture and some text, and include a "My Projects" heading.
+
+body {
+
+  font-family: Arial, sans-serif;
+
+  margin: 0;
+
+  padding: 0;
+
+  background-color: #f0f0f0;
+
+}
+
+.container {
+
+  width: 80%;
+
+  margin: auto;
+
+  background-color: white;
+
+  padding: 20px;
+
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+
+}
+
+.header-bar {
+
+  background-color: #00bfff;
+
+  height: 50px;
+
+}
+
+.about-me {
+
+  text-align: center;
+
+  padding: 20px;
+
+}
+
+.profile-pic {
+
+  border-radius: 50%;
+
+  width: 150px;
+
+  height: 150px;
+
+  object-fit: cover;
+
+}
+
+.about-me h2 {
+
+  margin-bottom: 10px;
+
+}
+
+.projects h2 {
+
+  margin-top: 40px;
+
+}
+
+And here's a basic HTML structure to go with it:
+
+<div class="container">
+
+  <div class="header-bar"></div>
+
+  <div class="about-me">
+
+    <h2>About Me</h2>
+
+    <img src="profile-pic.jpg" alt="Profile Picture" class="profile-pic">
+
+    <p>I am a student enthusiastic about technology and design. I love building interactive, user-friendly web applications and exploring new tools in the tech world.</p>
+
+  </div>
+
+  <div class="projects">
+
+    <h2>My Projects</h2>
+
+    <!-- Projects content goes here -->
+
+  </div>
+
+</div>
+
+Do you want me to adjust this CSS for any specific requirements or add anything to it?
